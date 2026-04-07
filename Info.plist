@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSCameraUsageDescription</key>
+	<string>Used to show your face as an overlay in the screen recording</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Used to capture your voice in the screen recording</string>
+</dict>
+</plist>
